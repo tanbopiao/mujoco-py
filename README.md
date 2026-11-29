@@ -175,3 +175,15 @@ This is somewhat dependent on internal OpenAI infrastructure at the moment, but 
 - Peter Welinder
 - Wojciech Zaremba
 - Jerry Tworek
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：openai/mujoco-py（已归档，末次提交 2023-12）
+- 许可：代码 MIT；内含 MuJoCo 模型文件衍生自 Roboti LLC 非商业条款（LICENSE.md 原文核验，2026-11-29）——整体归内，不对外服务分发
+- 保存定位：物理仿真绑定层的工程样本：Cython 绑定与仿真接口设计参照
+- 保存价值：物理仿真绑定层样本：RL 基础设施史料与 Cython 绑定工程参照
+- 利用方案：深读（Cython 绑定与仿真接口）；模型文件非商业条款归内不对外服务
